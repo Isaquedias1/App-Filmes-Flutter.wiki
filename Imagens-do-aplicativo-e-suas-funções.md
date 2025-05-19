@@ -1,19 +1,19 @@
-#### Tela inicial (sobre o jogo):
+### Tela inicial (sobre o jogo):
 
-##### Widgets:
+#### Widgets:
 
-#### Tela dos filmes:
+### Tela dos filmes:
 
-##### Widgets:
+#### Widgets:
 
-#### Para onde cada tela vai?
+### Para onde cada tela vai?
 
 No protótipo terá 3 tipos de botões:
 
-##### Home
+#### Home
 
 Ao clicar no ícone de casa ele moverá o usuário para a tela que mostra as informação sobre o jogo que estamos fazendo para a mostra cultural.
 
-##### Filmes
+#### Filmes
 
 Ao clicar no ícone de câmera ele moverá o usuário para a tela que mostra os filmes e suas especificações ditas anteriormente.
