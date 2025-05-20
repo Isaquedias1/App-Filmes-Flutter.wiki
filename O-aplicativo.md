@@ -10,7 +10,7 @@ O aplicativo vai mostrar os detalhes sobre os filmes escolhidos e deve conter:
 - link para o trailer
 - link para site/redes sociais.
 
-### Tela inicial (sobre o jogo):
+### Tela inicial (sobre o jogo) e tela sobre os filmes:
 
  O aplicativo tem uma tela inicial que começa explicando sobre o projeto e explicando onde cada filme vai ser usado nele e vai ter dois botões, o botão de casa vai levar para o começo da página inicial e o botão de câmera que leva para a tela de filmes.
 
