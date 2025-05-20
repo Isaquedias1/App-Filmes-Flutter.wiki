@@ -20,4 +20,4 @@ O aplicativo vai mostrar os detalhes sobre os filmes escolhidos e deve conter:
 
 ### Tela dos filmes:
 
-É tipo um catálogo de filmes que fala a sinopse, direção/produção, empresa/studio, gênero, dados de lançamentos, elenco, galeria de imagens, link para o trailer e link para site/redes sociais e tem os botões de informação e filme com as mesmas funções ditas acima.
+É tipo um catálogo de filmes que fala a sinopse, direção/produção, empresa/estúdio, gênero, dados de lançamentos, elenco, galeria de imagens, link para o trailer e link para site/redes sociais e tem os botões de informação e filme com as mesmas funções ditas acima.
