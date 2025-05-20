@@ -1,6 +1,6 @@
 Um protótipo de um aplicativo que mostra os filmes que nos baseamos para fazer o jogo da mostra cultural.
 
-O protótipo foi feito pelo site figma e mostrará os filmes que usamos para nos basear na produção do jogo que são:
+O protótipo foi feito pelo site figma e mostrará os filmes que usamos para nos basear na produção do jogo, que são:
 
 1. Sonic
 2. O auto da compadecida
