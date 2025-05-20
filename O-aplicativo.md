@@ -2,7 +2,7 @@ O aplicativo vai mostrar os detalhes sobre os filmes escolhidos e deve conter:
 
 - sinopse
 - direção/produção
-- empresa/studio
+- empresa/estúdio
 - gênero
 - dados de lançamentos
 - elenco
@@ -14,9 +14,9 @@ O aplicativo vai mostrar os detalhes sobre os filmes escolhidos e deve conter:
 
  O aplicativo tem uma tela inicial que começa explicando sobre o projeto e explicando onde cada filme vai ser usado nele e vai ter dois botões, o botão de informação vai levar para o começo da página inicial e o botão de filme que leva para a tela de filmes.
 
-### Tela da lista dos filme:
+### Tela da lista dos filmes:
 
-É uma tela que mostra a lista de filmes utilizados no projeto com seus titulos e imagens que ao clicar neles redireciona para uma tela que mostra informações sobre o filme.
+É uma tela que mostra a lista de filmes utilizados no projeto com seus títulos e imagens que ao clicar neles redireciona para uma tela que mostra informações sobre o filme.
 
 ### Tela dos filmes:
 
