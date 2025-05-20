@@ -16,7 +16,7 @@ Na página que mostra a lista de filmes temos as imagens de cada filmes, barras 
 
 #### Widgets:
 
-Tem os widgets da imagem para mostrar sobre o filme e textos com os requisitos pedidos que são: sinopse, direção/produção, empresa/studio, gênero, dados de lançamentos, elenco, galeria de imagens, link para o trailer e link para site/redes sociais.
+Tem os widgets da imagem para mostrar o filme e textos com os requisitos pedidos que são: sinopse, direção/produção, empresa/studio, gênero, dados de lançamentos, elenco, galeria de imagens, link para o trailer e link para site/redes sociais.
 
 ### Para onde cada tela vai?
 
