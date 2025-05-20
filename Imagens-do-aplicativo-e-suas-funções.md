@@ -8,7 +8,7 @@
 
 ### Para onde cada tela vai?
 
-No protótipo terá 3 tipos de botões:
+No protótipo terá 2 de botões na parte inferior do aplicativo:
 
 #### Home
 
