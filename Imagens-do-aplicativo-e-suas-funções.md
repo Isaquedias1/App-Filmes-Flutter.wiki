@@ -4,9 +4,9 @@
 
 #### Widgets:
 
-Na página que explica sobre o projeto temos barras para posicionar os icones e para estilização, o título, um texto que explica em que se conceitua o projeto e onde os filmes são usados no projeto e dois icones um de filme e um de informação.
+Na página que explica sobre o projeto temos barras para posicionar os ícones e para estilização, o título, um texto que explica em que se conceitua o projeto e onde os filmes são usados no projeto e dois ícones um de filme e um de informação.
 
-Na página que mostra a lista de filmes temos as imagens de cada filmes, barras para posicionar os icones e para estilização, os titulos dos filmes, o icone de favorito e os dois icones de filme e informação.
+Na página que mostra a lista de filmes temos as imagens de cada filmes, barras para posicionar os ícones e para estilização, os títulos dos filmes, o ícone de favorito e os dois ícones de filme e informação.
 
 ### Tela dos filmes:
 
@@ -16,7 +16,7 @@ Na página que mostra a lista de filmes temos as imagens de cada filmes, barras 
 
 #### Widgets:
 
-Tem os widgets da imagem para mostrar o filme e textos com os requisitos pedidos que são: sinopse, direção/produção, empresa/studio, gênero, dados de lançamentos, elenco, galeria de imagens, link para o trailer e link para site/redes sociais.
+Tem os widgets da imagem para mostrar o filme e textos com os requisitos pedidos que são: sinopse, direção/produção, empresa/estúdio, gênero, dados de lançamentos, elenco, galeria de imagens, link para o trailer e link para site/redes sociais.
 
 ### Para onde cada tela vai?
 
@@ -26,7 +26,7 @@ Podemos ver na imagem que na página de filmes ao clicar neles é redirecionado 
 
 #### Info
 
-Ao clicar no ícone de informação ele moverá o usuário para a tela que mostra as informação sobre o jogo que estamos fazendo para a mostra cultural.
+Ao clicar no ícone de informação ele moverá o usuário para a tela que mostra as informações sobre o jogo que estamos fazendo para a mostra cultural.
 
 #### Filme
 
