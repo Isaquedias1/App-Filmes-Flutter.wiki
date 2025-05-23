@@ -1,0 +1,1 @@
+O diagrama de classes do protótipo
