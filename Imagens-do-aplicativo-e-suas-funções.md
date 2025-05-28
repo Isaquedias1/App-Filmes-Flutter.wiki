@@ -2,7 +2,7 @@
 
 ![WhatsApp Image 2025-05-20 at 19 18 46](https://github.com/user-attachments/assets/e0344475-4599-4bc4-a4ff-e9a050acc735)
 
-#### Widgets:
+#### Conteúdo da tela:
 
 Na página que explica sobre o projeto temos barras para posicionar os ícones e para estilização, o título, um texto que explica em que se conceitua o projeto e onde os filmes são usados no projeto e dois ícones um de filme e um de informação.
 
