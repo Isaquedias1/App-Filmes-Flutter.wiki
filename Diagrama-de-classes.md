@@ -1,6 +1,6 @@
 O diagrama de classes do protótipo mostra foi feito com base em elementos do protótipo, pode ver o diagrama a baixo:
 
-![Filmes](https://github.com/user-attachments/assets/5851a930-712f-4106-94ee-d93aeeae8bd4)
+![image](https://github.com/user-attachments/assets/032d324f-e290-4407-9920-9db3b84b74ca)
 
 ### A classe filme possui as informações mostradas nas abas que os filmes aparecem e suas funções. A classe tem:
 
