@@ -14,7 +14,7 @@ Na página que mostra a lista de filmes temos as imagens de cada filmes, barras 
 
 ![WhatsApp Image 2025-05-20 at 19 18 47](https://github.com/user-attachments/assets/590233ff-8293-4ca7-b4c3-df8787a8dc25)
 
-#### Widgets:
+#### Conteúdo da tela:
 
 Tem os widgets da imagem para mostrar o filme e textos com os requisitos pedidos que são: sinopse, direção/produção, empresa/estúdio, gênero, dados de lançamentos, elenco, galeria de imagens, link para o trailer e link para site/redes sociais.
 
