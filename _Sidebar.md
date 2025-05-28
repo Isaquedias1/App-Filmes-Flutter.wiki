@@ -20,6 +20,8 @@
 
 [Widgets](https://github.com/Isaquedias1/Prototipo-figma/wiki/Widgets)
 
+- [Widgets](http://github.com/Vitoria-csantos/PdM-mostra2025/wiki/Descri%C3%A7%C3%A3o-de-Widgets)
+
 - [Widgets usados](https://github.com/Isaquedias1/Prototipo-figma/wiki/Widgets#widgets-usados)
 
 [Diagrama de classes](https://github.com/Isaquedias1/Prototipo-figma/wiki/Diagrama-de-classes)
