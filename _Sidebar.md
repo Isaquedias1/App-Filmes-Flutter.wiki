@@ -20,6 +20,8 @@
 
 [Widgets](https://github.com/Isaquedias1/Prototipo-figma/wiki/Widgets)
 
+- [Widgets usados](https://github.com/Isaquedias1/Prototipo-figma/wiki/Widgets#widgets-usados)
+
 [Diagrama de classes](https://github.com/Isaquedias1/Prototipo-figma/wiki/Diagrama-de-classes)
 
 - [Classe filme](https://github.com/Isaquedias1/Prototipo-figma/wiki/Diagrama-de-classes#a-classe-filme-possui-as-informa%C3%A7%C3%B5es-mostradas-nas-abas-que-os-filmes-aparecem-e-suas-fun%C3%A7%C3%B5es-a-classe-tem)
