@@ -7,6 +7,7 @@ A seguir as imagens sobre o modelo inicial do aplicativo de filmes.
 ### Descrição detalhada dos filmes
 
 ![image](https://github.com/user-attachments/assets/790971c0-792e-47ee-ab4e-01038df9e272)
+Página inicial do app, contendo todos os filmes disponíveis, todos os filmes são clicáveis, as imagens ilustrativas são os pôsteres de cada filme
 
 ![image](https://github.com/user-attachments/assets/f6521279-a07b-4c22-88af-eedd9f00a9a6)
 
