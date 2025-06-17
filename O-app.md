@@ -15,6 +15,8 @@ Ao clicar em um filme da lista, a segunda tela abre, contendo informações sobr
 
 ![image](https://github.com/user-attachments/assets/f6521279-a07b-4c22-88af-eedd9f00a9a6)
 
+Nas imagens acima temos dois botões que fazem o que está escrito sobre eles e acima as respectivas informações sobre os filmes.
+
 ### Vídeo
 
 Abaixo temos o vídeo de funcionamento do app
