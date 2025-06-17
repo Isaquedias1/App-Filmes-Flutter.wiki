@@ -17,5 +17,7 @@ Ao clicar em um filme da lista, a segunda tela abre, contendo informações sobr
 
 ### Vídeo
 
+Abaixo temos o vídeo de funcionamento do app
+
 https://github.com/user-attachments/assets/d95549b9-421e-40a4-aa17-aa493fb1ff4b
 
